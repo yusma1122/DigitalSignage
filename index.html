@@ -6,6 +6,13 @@
     <title>Digital Signage</title>
     <meta name="description" content="Aplikasi sistem informasi digital signage berbasis web untuk menampilkan jadwal kegiatan, pengumuman, agenda, galeri foto, dan video di layar TV. Hanya Rp98.000/bulan dengan Gratis Trial 7 Hari.">
     
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="manifest" href="img/site.webmanifest">
+
     <!-- Google Fonts: Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1008,27 +1015,9 @@
                                 <div class="w-9 h-9 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-600 flex items-center justify-center flex-shrink-0 font-bold">💬</div>
                                 <div>
                                     <div class="font-bold text-slate-900 dark:text-white">WhatsApp Layanan & Aktivasi</div>
-                                    <a href="https://wa.me/6281234567890?text=Halo%20Admin%20TV%20Tron%20Digital%20Signage,%20saya%20ingin%20bertanya%20mengenai%20layanan." target="_blank" rel="noopener" class="text-[#0066FF] hover:underline font-semibold">
-                                        +62 812-3456-7890 (Chat Langsung)
+                                    <a href="https://wa.me/6281250415890?text=Halo%20Admin%20TV%20Tron%20Digital%20Signage,%20saya%20ingin%20bertanya%20mengenai%20layanan." target="_blank" rel="noopener" class="text-[#0066FF] hover:underline font-semibold">
+                                        +62 812-5041-5890 (Chat Langsung)
                                     </a>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-3">
-                                <div class="w-9 h-9 rounded-xl bg-amber-100 dark:bg-amber-950 text-amber-600 flex items-center justify-center flex-shrink-0 font-bold">✉️</div>
-                                <div>
-                                    <div class="font-bold text-slate-900 dark:text-white">Email Resmi</div>
-                                    <a href="mailto:halo@tvtronsignage.id" class="text-[#0066FF] hover:underline font-semibold">
-                                        halo@tvtronsignage.id
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="flex items-start gap-3">
-                                <div class="w-9 h-9 rounded-xl bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 flex items-center justify-center flex-shrink-0 font-bold">🕒</div>
-                                <div>
-                                    <div class="font-bold text-slate-900 dark:text-white">Jam Operasional Dukungan</div>
-                                    <div class="text-slate-600 dark:text-slate-300">Senin – Sabtu, 08.00 – 17.00 WITA</div>
                                 </div>
                             </div>
                         </div>
@@ -1073,7 +1062,7 @@
             </div>
 
             <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-300">
-                <div>© <span id="yearNow">2026</span> TV Tron Digital Signage. Seluruh Hak Cipta Dilindungi.</div>
+                <div>© <span id="yearNow">2026</span> TV Tron Digital Signage.</div>
                 <div>Layanan SaaS Digital Signage • Indonesia</div>
             </div>
         </div>
@@ -1406,7 +1395,7 @@
             const paketLabel = mode === 'trial' ? 'Gratis Trial 7 Hari' : 'Berlangganan Bulanan (Rp98.000/bulan)';
             const msg = `Halo Admin TV Tron Digital Signage,%0A%0ASaya ingin mengajukan:%0A• *Layanan:* ${encodeURIComponent(paketLabel)}%0A• *Instansi:* ${encodeURIComponent(instansi)}%0A• *ID Perangkat:* ${encodeURIComponent(device)}%0A• *No. WA PIC:* ${encodeURIComponent(wa)}%0A%0AMohon informasi aktivasi selanjutnya. Terima kasih.`;
 
-            window.open(`https://wa.me/6281234567890?text=${msg}`, '_blank', 'noopener');
+            window.open(`https://wa.me/6281250415890?text=${msg}`, '_blank', 'noopener');
             closeOrderModal();
         }
 
